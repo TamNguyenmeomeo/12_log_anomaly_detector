@@ -14,7 +14,16 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 html,body,[class*="css"]{font-family:'Inter',sans-serif;}
-.stApp{background:linear-gradient(135deg,#0f0c29,#1a1a4e,#0f3460);min-height:100vh;}
+.stApp, .stApp > header, section.main, section.main > div, .block-container {
+    background:linear-gradient(135deg,#0f0c29,#1a1a4e,#0f3460) !important;
+    min-height:100vh;
+}
+section[data-testid="stSidebar"],
+section[data-testid="stSidebar"] > div:first-child,
+[data-testid="stSidebarContent"] {
+    background: linear-gradient(180deg,#0f0c29,#1a1a4e) !important;
+}
+section[data-testid="stSidebar"] * { color: rgba(255,255,255,0.85) !important; }
 .glass-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:24px;margin-bottom:20px;backdrop-filter:blur(12px);}
 .metric-glass{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-radius:16px;padding:20px;text-align:center;}
 .metric-glass h4{color:rgba(255,255,255,0.6);font-size:12px;margin:0;text-transform:uppercase;letter-spacing:1px;}
