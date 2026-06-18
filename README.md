@@ -1,5 +1,7 @@
 # 🔍 Machine Learning Server Log Anomaly Detector
 
+[![Python CI](https://github.com/TamNguyenmeomeo/12_log_anomaly_detector/actions/workflows/ci.yml/badge.svg)](https://github.com/TamNguyenmeomeo/12_log_anomaly_detector/actions/workflows/ci.yml)
+
 A diagnostic, web-based log analyzer built with **Streamlit**, **Pandas**, and **Scikit-Learn**. It uses an unsupervised machine learning algorithm (**Isolation Forest**) to automatically detect system anomalies, cyber attacks (brute force entries), and latency spikes from server logs based on numeric features (`response_time_ms` and `failure_rate`).
 
 ---
